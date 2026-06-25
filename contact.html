@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Liên hệ với Phan Thanh Chương - Sinh viên ĐH Gia Định">
+        <title>PHAN THANH CHƯƠNG - Giới Thiệu | ĐH Gia Định</title>
+    </head>
+    <header>
+        <h1>Liên Hệ</h1>
+      <nav> <a href ="index.html">Trang chủ</a>
+        <a href ="about.html">Giới thiệu</a>
+        <a href ="contact.html">Liên hệ</a>
+        <a href = "https://github.com/" target = "_blank" rel="noopener noreferrer">Github</a>
+     </nav> 
+    </header>
+    <main>
+    <form action = "#" methond="POST">
+        <fieldset>
+            <legend>Thông tin cá nhân</legend>
+            <label for="name">Họ và tên</label>
+            <input type="text" id="name" name="name" required minlength="2" maxlength="50" placeholder="Nhập họ và tên">
+            <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="email@example.com">
+           </div>
+            <div><label for="phone">Số điện thoại</label>
+            <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="0123456789">
+            <label for="birthdate">Ngày sinh</label>
+            <input type="date" id="birthdate" name="birthdate" required></div>
+        <label for="university">Trường đại học:</label>
+<input type="text" id="university" list="universities"
+       placeholder="Nhập tên trường">
+
+<datalist id="universities">
+    <option value="Đại học Bách khoa Hà Nội">
+    <option value="Đại học Quốc gia Hà Nội">
+    <option value="Đại học FPT">
+    <option value="Đại học Công nghiệp Hà Nội">
+</datalist>
+        </fieldset>
+        <fieldset>
+            <legend>Nội dung liên hệ</legend>
+            <label for ="subject dropdown">Kênh</label>
+            <select id="subject dropdown" name="subject dropdown">
+                <option value="-Email-">Email</option>
+                <option value="-Phone-">Số điện thoại</option>
+                <option value="-Zalo-">Zalo</option>
+                <option value="-khác-">Khác</option>
+            </select>
+            <label for="message">Tin nhắn</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <check box>
+                <input type="checkbox" id="subscribe" name="subscribe">
+                <label for="subscribe">Đồng ý </label>
+        </fieldset>
+        <button type="submit">Gửi</button>
+        <button type="reset">Xóa và nhập lại</button>
+    </form>
+    </main>
+     <footer>
+        <address>
+            <p>liên hệ:phanthanhchuong@gmail.com </p>
+            <p> hotline: 0865251964</p>
+        </address>
+        <time datetime="2026-06-25">Ngày cập nhật: 25/06/2026</time>
+    </footer>
+</body>
+</html>
